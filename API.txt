@@ -1,0 +1,21 @@
+WEB:
+https://supabase.com/dashboard/project/voggqikxhqmkemqegxjf/editor/17453
+
+
+https://supabase.com/dashboard/project/voggqikxhqmkemqegxjf/settings/api
+
+
+Project URL
+https://voggqikxhqmkemqegxjf.supabase.co
+
+
+anonpublic
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZvZ2dxaWt4aHFta2VtcWVneGpmIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjA5NTczMDEsImV4cCI6MjA3NjUzMzMwMX0.uTEqhcuvUlhUG6zeUGd0niWwXYDSKyV_YtHV0ZB9Qio
+
+eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZvZ2dxaWt4aHFta2VtcWVneGpmIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc2MDk1NzMwMSwiZXhwIjoyMDc2NTMzMzAxfQ.IInWJKlaIF_8fxajXGyeLh5-OdoaouEd_OJhlLn2ygQ
+
+Cài thư viện Supabase trong WinForms
+dotnet add package Supabase
+dotnet add package Supabase.Realtime
+
+Newtonsoft.Json
